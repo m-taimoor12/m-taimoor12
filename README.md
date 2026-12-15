@@ -35,6 +35,7 @@ An **AI-powered, budget-friendly travel planner** for trips to northern Pakistan
 | 💸 **SpendWise** | Expense tracker with category charts, monthly view and CSV export | HTML · CSS · JavaScript | [Live](https://m-taimoor12.github.io/expense-tracker/) · [Code](https://github.com/m-taimoor12/expense-tracker) |
 | 🧠 **BrainBlitz** | Timed trivia quiz with categories, streaks and a leaderboard | JavaScript · Open Trivia DB | [Live](https://m-taimoor12.github.io/quiz-app/) · [Code](https://github.com/m-taimoor12/quiz-app) |
 | ⛅ **SkyCast** | Weather dashboard with city search, 24-hour chart, 7-day forecast and air quality | HTML · CSS · JavaScript · Open-Meteo | [Live](https://m-taimoor12.github.io/weather-dashboard/) · [Code](https://github.com/m-taimoor12/weather-dashboard) |
+| 🇩🇪 **Wortweg** | German A1 trainer with picture flashcards, pronunciation check, spaced repetition and exam prep | React · TypeScript · Tailwind | [Live](https://m-taimoor12.github.io/german-a1-trainer/) · [Code](https://github.com/m-taimoor12/german-a1-trainer) |
 | 🧮 **Problem Solving** | Arrays, strings, recursion, sorting, linked lists, DP and more | Python · C++ | [Code](https://github.com/m-taimoor12/problem-solving) |
 
 ### Tech I use
@@ -47,6 +48,7 @@ An **AI-powered, budget-friendly travel planner** for trips to northern Pakistan
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
