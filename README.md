@@ -34,6 +34,7 @@ An **AI-powered, budget-friendly travel planner** for trips to northern Pakistan
 | 🛍️ **ShopEase** | E-commerce store with search, filters, wishlist, cart and checkout | React · Vite · REST API | [Live](https://m-taimoor12.github.io/shopease-store/) · [Code](https://github.com/m-taimoor12/shopease-store) |
 | 💸 **SpendWise** | Expense tracker with category charts, monthly view and CSV export | HTML · CSS · JavaScript | [Live](https://m-taimoor12.github.io/expense-tracker/) · [Code](https://github.com/m-taimoor12/expense-tracker) |
 | 🧠 **BrainBlitz** | Timed trivia quiz with categories, streaks and a leaderboard | JavaScript · Open Trivia DB | [Live](https://m-taimoor12.github.io/quiz-app/) · [Code](https://github.com/m-taimoor12/quiz-app) |
+| ⛅ **SkyCast** | Weather dashboard with city search, 24-hour chart, 7-day forecast and air quality | HTML · CSS · JavaScript · Open-Meteo | [Live](https://m-taimoor12.github.io/weather-dashboard/) · [Code](https://github.com/m-taimoor12/weather-dashboard) |
 | 🧮 **Problem Solving** | Arrays, strings, recursion, sorting, linked lists, DP and more | Python · C++ | [Code](https://github.com/m-taimoor12/problem-solving) |
 
 ### Tech I use
