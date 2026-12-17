@@ -37,6 +37,7 @@ An **AI-powered, budget-friendly travel planner** for trips to northern Pakistan
 | ⛅ **SkyCast** | Weather dashboard with city search, 24-hour chart, 7-day forecast and air quality | HTML · CSS · JavaScript · Open-Meteo | [Live](https://m-taimoor12.github.io/weather-dashboard/) · [Code](https://github.com/m-taimoor12/weather-dashboard) |
 | 🇩🇪 **Wortweg** | German A1 trainer with picture flashcards, pronunciation check, spaced repetition and exam prep | React · TypeScript · Tailwind | [Live](https://m-taimoor12.github.io/german-a1-trainer/) · [Code](https://github.com/m-taimoor12/german-a1-trainer) |
 | 🎓 **GradePath** | NUML GPA & CGPA planner with a target-CGPA grade solver, repeat simulator, charts and printable transcript | HTML · CSS · JavaScript · Canvas | [Live](https://m-taimoor12.github.io/numl-cgpa-planner/) · [Code](https://github.com/m-taimoor12/numl-cgpa-planner) |
+| 💌 **Dawatnama** | Wedding card maker for Nikah, Mehndi, Barat and Walima with Urdu fonts, canvas editor, QR RSVP and PDF export | React · Vite · Canvas | [Live](https://m-taimoor12.github.io/wedding-card-maker/) · [Code](https://github.com/m-taimoor12/wedding-card-maker) |
 | 🧮 **Problem Solving** | Arrays, strings, recursion, sorting, linked lists, DP and more | Python · C++ | [Code](https://github.com/m-taimoor12/problem-solving) |
 
 ### Tech I use
